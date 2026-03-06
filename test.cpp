@@ -1,5 +1,7 @@
 #include <iostream>
 
 int main(){
-    std::cout << "깃허브 연습";
+    int n;
+    std::cin >> n;
+    std::cout << n;
 }
